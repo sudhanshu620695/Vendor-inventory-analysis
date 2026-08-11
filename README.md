@@ -11,11 +11,11 @@ This project provides an analytical solution to monitor, evaluate, and optimize 
 *   **Interactive Dashboards:** (If applicable) Presents findings through easy-to-read visualizations.
 
 ## Technologies Used
-*   **Programming Language:** Python / R *(choose one)*
+*   **Programming Language:** Python 
 *   **Data Manipulation:** Pandas, NumPy
 *   **Data Visualization:** Matplotlib, Seaborn, Plotly, or PowerBI/Tableau
-*   **Database:** SQL / PostgreSQL / MongoDB *(specify if used)*
-*   **Machine Learning (Optional):** Scikit-learn for demand forecasting
+*   **Database:** SQL / PostgreSQL 
+
 
 ## Project Structure
 ```text
