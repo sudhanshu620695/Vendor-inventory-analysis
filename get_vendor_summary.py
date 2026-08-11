@@ -72,7 +72,7 @@ def create_vendor_summary(conn):
         ORDER BY ps.TotalPurchaseDollars DESC
         """, conn)
     return vendor_sales_summary
-#cleaning data
+# cleaning data
 def clean_data(df):
     df['Volume'] = df['Volume'].astype('float64')
     df.fillna(0, inplace = True)
